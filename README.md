@@ -1,3 +1,5 @@
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4u5WnDuaIaHQXNLdhAlNZnGAVGA4_CXDwoNp4ZPaI6ejEQi43m5s9Tdc&s=10" alt="GIT" width="300" />
+
 # student_project
 
 ## A simple Python project for learning Git and GitHub.
