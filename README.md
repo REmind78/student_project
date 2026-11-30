@@ -132,7 +132,6 @@ Move the student_project to GitHub and manage it with an online repository.
 Create a new repository named student_project.
 Set Repository to Public.
 Create README.md file.
-# Student Project A simple Python project for learning Git and GitHub.
 Part 2 — Connecting Local Repository to GitHub
 Add the related GitHub Remote.
 View remotes.
