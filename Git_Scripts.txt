@@ -1,0 +1,72 @@
+#1.Creating a repository and the first commit
+=============================================
+mkdir sudent_project
+cd student_project
+touch main.py
+echo 'print("Hello Student")' >> main.py
+git status
+git init 
+git status
+git add main.py
+git commit -m "The main.py file was created with its initial content."
+git log
+
+#2.Modifying files, committing, and amending the last commit
+============================================================
+echo 'print("Welcome to Python Course")' >> main.py
+git diff 
+git commit -am "Add welcome message"
+echo 'print("Learning Git")' >> main.py
+git commit --amend
+git log
+
+#3.Branch & Merge
+=================
+git checkout -b feature
+touch student.py
+git status
+echo -e 'name = "Ali"\ngrade = 18\n\nprint(f"Student: {name} - Grade: {grade}")' > student.py
+git add Student.py
+git commit -m "The student file was created and initialized"
+git switch master
+echo 'print("Main branch update")' >> main.py
+git commit -am "Main branch update"
+git merge feature
+git log
+
+#4.Stashing and Restoring Changes
+=================================
+echo 'print("Temporary change")' >> main.py
+git status
+git stash
+git checkout -b bugfix
+echo 'Bug fixed' > bug.txt
+git add bug.txt
+git commit -m "bug.txt created"
+git switch master
+git stash pop
+cat main.py
+
+#5.Reset & Revert
+=================
+echo 'This file should not be here.' > secret.txt
+git commit -am "secret.txt created"
+git log commit 
+git revert a994bdfdc6ec3
+git status
+git commit -am "Temporary commit"
+git reset e41587c4f6c
+git log
+
+#6.GitHub، Remote، Push، Pull and Authentication
+================================================
+git remote add origin https://github.com/REmind78/student_project.git
+git remote
+git log
+git status
+git push origin master
+git checkout -b features/student
+touch student-info.py
+git add student-info.py
+git commit -m "student-info.py created"
+git push -u origin features/student-info
